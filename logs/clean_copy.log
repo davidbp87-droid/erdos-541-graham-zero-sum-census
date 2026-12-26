@@ -1,0 +1,18 @@
+primary census reproduces data/ OK
+independent brute force reproduces data/brute_counts.csv OK
+n=2 brute-force Python census OK valid=2
+n=3 brute-force Python census OK valid=6
+n=4 brute-force Python census OK valid=10
+n=5 brute-force Python census OK valid=24
+n=6 brute-force Python census OK valid=20
+n=7 brute-force Python census OK valid=48
+n=8 brute-force Python census OK valid=44
+independent C brute-force counts n<=11 match main census OK
+all 8066 listed valid multisets rechecked OK; summary OK (vacuous=0, max distinct<=2 for n=2..31)
+VERIFY541 PASS
+NEGATIVE CONTROLS 541 PASS (mutations rejected as expected)
+RUN541 PASS
+
+real	2m31.111s
+user	0m28.426s
+sys	0m0.234s

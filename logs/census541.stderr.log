@@ -1,0 +1,34 @@
+n=2 valid=2 vacuous=0 maxdistinct=2
+n=3 valid=6 vacuous=0 maxdistinct=2
+n=4 valid=10 vacuous=0 maxdistinct=2
+n=5 valid=24 vacuous=0 maxdistinct=2
+n=6 valid=20 vacuous=0 maxdistinct=2
+n=7 valid=48 vacuous=0 maxdistinct=2
+n=8 valid=44 vacuous=0 maxdistinct=2
+n=9 valid=60 vacuous=0 maxdistinct=2
+n=10 valid=72 vacuous=0 maxdistinct=2
+n=11 valid=120 vacuous=0 maxdistinct=2
+n=12 valid=68 vacuous=0 maxdistinct=2
+n=13 valid=168 vacuous=0 maxdistinct=2
+n=14 valid=156 vacuous=0 maxdistinct=2
+n=15 valid=128 vacuous=0 maxdistinct=2
+n=16 valid=184 vacuous=0 maxdistinct=2
+n=17 valid=288 vacuous=0 maxdistinct=2
+n=18 valid=204 vacuous=0 maxdistinct=2
+n=19 valid=360 vacuous=0 maxdistinct=2
+n=20 valid=232 vacuous=0 maxdistinct=2
+n=21 valid=264 vacuous=0 maxdistinct=2
+n=22 valid=420 vacuous=0 maxdistinct=2
+n=23 valid=528 vacuous=0 maxdistinct=2
+n=24 valid=280 vacuous=0 maxdistinct=2
+n=25 valid=520 vacuous=0 maxdistinct=2
+n=26 valid=600 vacuous=0 maxdistinct=2
+n=27 valid=504 vacuous=0 maxdistinct=2
+n=28 valid=492 vacuous=0 maxdistinct=2
+n=29 valid=840 vacuous=0 maxdistinct=2
+n=30 valid=464 vacuous=0 maxdistinct=2
+n=31 valid=960 vacuous=0 maxdistinct=2
+
+real	2m58.975s
+user	0m18.447s
+sys	0m0.029s
